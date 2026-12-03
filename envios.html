@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Solare — Envios</title>
+<style>
+  :root {
+    --bg: #f0f4f1; --surface: #fff; --border: #e2e8e4; --text: #1a2e1e; --muted: #6b8072;
+    --primary: #16a34a; --primary-dark: #1a3c34; --primary-light: #dcfce7; --primary-mid: #bbf7d0;
+    --yellow: #ca8a04; --yellow-light: #fef9c3; --red: #dc2626; --red-light: #fee2e2; --blue: #2563eb; --blue-light: #dbeafe;
+    --radius: 14px; --shadow: 0 1px 3px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.07);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  .topbar { background: var(--primary-dark); color: #fff; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+  .brand-icon { width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,.15); display: flex; align-items: center; justify-content: center; }
+  .top-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .balance { background: rgba(255,255,255,.12); border-radius: 20px; padding: 6px 14px; font-size: 13px; }
+  .balance b { color: #86efac; }
+  .tbtn { font-size: 13px; color: #fff; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); padding: 7px 14px; border-radius: 8px; cursor: pointer; text-decoration: none; font-weight: 600; white-space: nowrap; font-family: inherit; }
+
+  .main { padding: 22px; max-width: 1500px; margin: 0 auto; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tab { border: 2px solid var(--border); background: var(--surface); color: var(--text); padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+  .tab.active { background: var(--primary-dark); border-color: var(--primary-dark); color: #fff; }
+  .tab .n { display: inline-block; margin-left: 6px; background: rgba(0,0,0,.08); padding: 1px 8px; border-radius: 10px; font-size: 12px; }
+  .tab.active .n { background: rgba(255,255,255,.2); }
+
+  .toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .search { flex: 1; min-width: 220px; padding: 10px 14px; border: 2px solid var(--border); border-radius: 10px; font-size: 14px; font-family: inherit; background: var(--surface); }
+  .btn { border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 700; font-size: 13.5px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .btn-green { background: linear-gradient(135deg, #16a34a, #15803d); color: #fff; box-shadow: 0 2px 8px rgba(22,163,74,.3); }
+  .btn-dark { background: var(--primary-dark); color: #fff; }
+  .btn-light { background: var(--surface); color: var(--text); border: 2px solid var(--border); }
+  .btn-blue { background: var(--blue-light); color: var(--blue); border: 1px solid #bfdbfe; }
+  .btn-yellow { background: var(--yellow-light); color: #854d0e; border: 1px solid #fde68a; }
+  .btn-sm { padding: 7px 11px; font-size: 12.5px; }
+
+  .table-wrap { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); overflow: hidden; }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  thead th { text-align: left; padding: 11px 14px; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; background: #f6faf7; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  tbody tr { border-bottom: 1px solid var(--border); }
+  tbody tr:hover { background: #f8fdf9; }
+  td { padding: 12px 14px; vertical-align: top; }
+  .name { font-weight: 700; }
+  .sub { font-size: 12px; color: var(--muted); margin-top: 2px; line-height: 1.45; }
+  .units { font-size: 20px; font-weight: 800; color: var(--primary-dark); }
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 20px; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+  .b-green { background: var(--primary-light); color: var(--primary); border: 1px solid var(--primary-mid); }
+  .b-yellow { background: var(--yellow-light); color: var(--yellow); border: 1px solid #fde68a; }
+  .b-red { background: var(--red-light); color: var(--red); border: 1px solid #fca5a5; }
+  .b-gray { background: #f0f4f1; color: var(--muted); border: 1px solid var(--border); }
+  .actions { display: flex; flex-direction: column; gap: 6px; min-width: 170px; }
+  .err { font-size: 12px; color: var(--red); margin-top: 6px; max-width: 260px; line-height: 1.4; }
+  .track { font-family: 'Courier New', monospace; font-weight: 700; font-size: 13px; color: var(--primary-dark); }
+  a.link { color: var(--primary); font-weight: 700; text-decoration: none; }
+  .empty { text-align: center; padding: 50px 20px; color: var(--muted); font-size: 15px; }
+  .chk { width: 18px; height: 18px; cursor: pointer; }
+
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--primary-dark); color: #fff; padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 600; box-shadow: 0 8px 24px rgba(0,0,0,.2); display: none; z-index: 50; max-width: 92vw; }
+  .toast.err-t { background: var(--red); }
+
+  #login { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; background: linear-gradient(145deg, #0d2118, #1a3c34 50%, #14532d); }
+  .login-box { background: #fff; border-radius: 18px; padding: 32px 24px; width: 100%; max-width: 360px; text-align: center; }
+  .login-box h1 { font-size: 20px; color: var(--primary-dark); margin-bottom: 16px; }
+  .login-box input { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 15px; margin-bottom: 10px; }
+  .login-box button { width: 100%; padding: 12px; border: 0; border-radius: 10px; background: var(--primary-dark); color: #fff; font-weight: 700; font-size: 15px; cursor: pointer; }
+  .login-err { color: var(--red); font-size: 13px; min-height: 18px; margin-top: 8px; }
+
+  @media (max-width: 640px) { .main { padding: 14px; } .topbar { padding: 12px 14px; } }
+</style>
+</head>
+<body>
+
+<div id="login" style="display:none">
+  <form class="login-box" onsubmit="doLogin(event)">
+    <h1>📦 Solare — Envios</h1>
+    <input type="password" id="pwd" placeholder="Senha do dashboard" autocomplete="current-password">
+    <button type="submit">Entrar</button>
+    <div class="login-err" id="login-err"></div>
+  </form>
+</div>
+
+<div id="app" style="display:none">
+  <div class="topbar">
+    <div class="brand"><div class="brand-icon">📦</div> Solare — Envios (SuperFrete)</div>
+    <div class="top-right">
+      <div class="balance">Saldo SuperFrete: <b id="balance">—</b></div>
+      <button class="tbtn" onclick="load()">↻ Atualizar</button>
+      <a class="tbtn" href="dashboard.html">← Dashboard</a>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="tabs">
+      <button class="tab active" data-tab="todo" onclick="setTab('todo')">A enviar <span class="n" id="n-todo">0</span></button>
+      <button class="tab" data-tab="done" onclick="setTab('done')">Etiquetas geradas <span class="n" id="n-done">0</span></button>
+      <button class="tab" data-tab="problem" onclick="setTab('problem')">Com problema <span class="n" id="n-problem">0</span></button>
+    </div>
+
+    <div class="toolbar">
+      <input class="search" id="search" placeholder="Buscar por nome, CPF, CEP ou cidade…" oninput="render()">
+      <button class="btn btn-green" id="bulk-create" onclick="bulkCreate()" disabled>Gerar etiquetas selecionadas</button>
+      <button class="btn btn-dark" id="bulk-print" onclick="bulkPrint()" disabled>🖨 Imprimir selecionadas</button>
+    </div>
+
+    <div class="table-wrap"><div class="table-scroll">
+      <table>
+        <thead><tr>
+          <th><input type="checkbox" class="chk" id="chk-all" onclick="toggleAll(this)"></th>
+          <th>Data</th><th>Cliente</th><th>Endereço</th><th>Luminárias</th><th>Cor</th><th>Valor</th><th>Envio</th><th>Ações</th>
+        </tr></thead>
+        <tbody id="rows"><tr><td colspan="9" class="empty">Carregando…</td></tr></tbody>
+      </table>
+    </div></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  var password = '';
+  var rows = [];
+  var tab = 'todo';
+  var selected = {};
+  var busy = {};
+  var COLORS = { warm: 'Quente (amarela)', white: 'Branca' };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function brl(n) { return 'R$ ' + (Number(n) || 0).toFixed(2).replace('.', ','); }
+  function fmtDate(s) { var d = new Date(s); return d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }
+  function fmtCpf(c) { c = String(c || '').replace(/\D/g, ''); return c.length === 11 ? c.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4') : c; }
+
+  function toast(msg, isErr) {
+    var t = $('toast'); t.textContent = msg; t.className = 'toast' + (isErr ? ' err-t' : ''); t.style.display = 'block';
+    clearTimeout(t._h); t._h = setTimeout(function () { t.style.display = 'none'; }, isErr ? 7000 : 3500);
+  }
+
+  async function api(body) {
+    body.password = password;
+    var res = await fetch('/api/order-actions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    if (res.status === 401) { logout('Senha incorreta.'); throw new Error('Senha incorreta.'); }
+    var data = await res.json().catch(function () { return {}; });
+    if (!res.ok && !data.error) data.error = 'Erro ' + res.status;
+    return data;
+  }
+
+  // Em que aba cada pedido aparece
+  function group(r) {
+    var st = r.sf.status;
+    if (st === 'pending_payment' || st === 'error') return 'problem';
+    if (r.sf.id) return 'done';
+    return 'todo';
+  }
+
+  async function load() {
+    try {
+      var d = await api({ action: 'sf-list' });
+      if (d.error) throw new Error(d.error);
+      rows = d.rows || [];
+      $('balance').textContent = d.balance == null ? '—' : brl(d.balance);
+      render();
+    } catch (e) { toast('Não foi possível carregar: ' + e.message, true); }
+  }
+
+  function statusCell(r) {
+    var s = r.sf, h = '';
+    if (s.status === 'processing') return '<span class="badge b-yellow">⏳ Gerando…</span>';
+    if (!s.id && s.status !== 'error') return '<span class="badge b-gray">Sem etiqueta</span>';
+    if (s.status === 'error') return '<span class="badge b-red">Erro</span><div class="err">' + esc(s.error) + '</div>';
+    if (s.status === 'pending_payment') h += '<span class="badge b-yellow">Aguardando pagamento</span><div class="err">' + esc(s.error || '') + '</div>';
+    else h += '<span class="badge b-green">✓ Etiqueta gerada</span>';
+    h += '<div class="sub">' + esc(s.carrier || '') + (s.price ? ' · ' + brl(s.price) : '') + '</div>';
+    if (r.tracking_code) h += '<div class="sub">Rastreio: <span class="track">' + esc(r.tracking_code) + '</span></div>';
+    if (s.pudo && s.pudo.unit) h += '<div class="sub">Ponto: <b>' + esc(s.pudo.unit) + '</b>' + (s.pudo.city ? ' (' + esc(s.pudo.city) + ')' : '') + '</div>';
+    return h;
+  }
+
+  function actionsCell(r) {
+    var id = r.id, s = r.sf, b = busy[id];
+    if (b) return '<div class="actions"><button class="btn btn-light btn-sm" disabled>⏳ ' + esc(b) + '</button></div>';
+    var h = '<div class="actions">';
+    if (!s.id && s.status !== 'processing') {
+      h += '<button class="btn btn-green btn-sm" onclick="createOne(\'' + id + '\')">📦 Gerar etiqueta</button>';
+      if (!r.order_placed) h += '<button class="btn btn-light btn-sm" onclick="markSent(\'' + id + '\')">Já enviado (tirar da lista)</button>';
+    }
+    if (s.id) {
+      if (s.status === 'pending_payment') h += '<button class="btn btn-yellow btn-sm" onclick="retry(\'' + id + '\')">💳 Tentar pagar de novo</button>';
+      else {
+        h += '<button class="btn btn-dark btn-sm" onclick="printOne(\'' + id + '\')">🖨 Imprimir etiqueta</button>';
+        if (s.tracking_url) h += '<a class="btn btn-blue btn-sm" style="text-align:center;text-decoration:none" href="' + esc(s.tracking_url) + '" target="_blank" rel="noopener">📍 Ver rastreio</a>';
+        if (!r.tracking_code) h += '<button class="btn btn-light btn-sm" onclick="retry(\'' + id + '\')">↻ Buscar rastreio</button>';
+      }
+    }
+    return h + '</div>';
+  }
+
+  function render() {
+    var q = $('search').value.trim().toLowerCase();
+    var counts = { todo: 0, done: 0, problem: 0 };
+    rows.forEach(function (r) { counts[group(r)]++; });
+    ['todo', 'done', 'problem'].forEach(function (k) { $('n-' + k).textContent = counts[k]; });
+
+    var list = rows.filter(function (r) {
+      if (group(r) !== tab) return false;
+      if (!q) return true;
+      var a = r.address || {};
+      return [r.name, r.cpf, a.cep, a.city, a.state, r.tracking_code].join(' ').toLowerCase().indexOf(q) !== -1
+        || String(r.cpf || '').replace(/\D/g, '').indexOf(q.replace(/\D/g, '') || '#') !== -1;
+    });
+
+    $('rows').innerHTML = list.length ? list.map(function (r) {
+      var a = r.address || {};
+      return '<tr>' +
+        '<td><input type="checkbox" class="chk" ' + (selected[r.id] ? 'checked' : '') + ' onclick="sel(\'' + r.id + '\', this.checked)"></td>' +
+        '<td style="white-space:nowrap">' + fmtDate(r.created_at) + '</td>' +
+        '<td><div class="name">' + esc(r.name) + '</div><div class="sub">CPF ' + esc(fmtCpf(r.cpf)) + '<br>' + esc(r.phone || '') + '</div></td>' +
+        '<td style="min-width:200px"><div>' + esc([a.street, a.number].filter(Boolean).join(', ')) + (a.complement ? ' — ' + esc(a.complement) : '') + '</div>' +
+          '<div class="sub">' + esc(a.district || '') + '<br>' + esc([a.city, a.state].filter(Boolean).join(' - ')) + ' · CEP ' + esc(a.cep || '') + '</div></td>' +
+        '<td><div class="units">' + r.units + '</div>' + (r.upsellUnits ? '<div class="sub">inclui +' + r.upsellUnits + ' do upsell</div>' : '') + '</td>' +
+        '<td style="white-space:nowrap">' + esc(COLORS[r.color] || r.color || '') + '</td>' +
+        '<td style="white-space:nowrap"><b>' + brl(r.total) + '</b><div class="sub">' + (r.payment_method === 'pix' ? 'Pix' : 'Cartão') + '</div></td>' +
+        '<td style="min-width:170px">' + statusCell(r) + '</td>' +
+        '<td>' + actionsCell(r) + '</td>' +
+      '</tr>';
+    }).join('') : '<tr><td colspan="9" class="empty">' + (tab === 'todo' ? 'Nenhum pedido a enviar. 🎉' : 'Nada por aqui.') + '</td></tr>';
+
+    var selIds = selectedIds();
+    $('bulk-create').disabled = !selIds.some(function (id) { var r = byId(id); return r && !r.sf.id && r.sf.status !== 'processing'; });
+    $('bulk-print').disabled = !selIds.some(function (id) { var r = byId(id); return r && r.sf.id && r.sf.status !== 'pending_payment'; });
+    $('bulk-create').textContent = 'Gerar etiquetas selecionadas' + (selIds.length ? ' (' + selIds.length + ')' : '');
+    $('bulk-print').textContent = '🖨 Imprimir selecionadas' + (selIds.length ? ' (' + selIds.length + ')' : '');
+  }
+
+  function byId(id) { return rows.find(function (r) { return r.id === id; }); }
+  function selectedIds() { return Object.keys(selected).filter(function (k) { return selected[k]; }); }
+  function sel(id, on) { selected[id] = on; render(); }
+  function toggleAll(cb) {
+    var q = $('search').value.trim().toLowerCase();
+    rows.forEach(function (r) { if (group(r) === tab) selected[r.id] = cb.checked; });
+    render();
+  }
+  function setTab(t) {
+    tab = t; selected = {}; $('chk-all').checked = false;
+    document.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('active', b.dataset.tab === t); });
+    render();
+  }
+
+  // Gera a etiqueta de um pedido (pergunta antes, porque é pago com o saldo)
+  async function generate(id, askFirst) {
+    var r = byId(id); if (!r) return false;
+    if (askFirst && !confirm('Gerar etiqueta de ' + r.name + ' (' + r.units + ' luminárias)?\n\nA etiqueta é paga na hora com o saldo da SuperFrete.')) return false;
+    busy[id] = 'Gerando…'; render();
+    try {
+      var d = await api({ action: 'sf-create', orderId: id });
+      if (d.duplicate) {
+        if (confirm(d.error)) d = await api({ action: 'sf-create', orderId: id, force: true });
+        else { delete busy[id]; render(); return false; }
+      }
+      if (d.ok) toast('Etiqueta gerada para ' + r.name + (d.carrier ? ' (' + d.carrier + ' · ' + brl(d.price) + ')' : '') + '.');
+      else toast(r.name + ': ' + (d.error || 'não foi possível gerar.'), true);
+      return !!d.ok;
+    } catch (e) { toast(r.name + ': ' + e.message, true); return false; }
+    finally { delete busy[id]; await load(); }
+  }
+
+  function createOne(id) { generate(id, true); }
+
+  async function bulkCreate() {
+    var ids = selectedIds().filter(function (id) { var r = byId(id); return r && !r.sf.id && r.sf.status !== 'processing'; });
+    if (!ids.length) return;
+    var total = ids.reduce(function (s, id) { return s + byId(id).units; }, 0);
+    if (!confirm('Gerar ' + ids.length + ' etiqueta(s) (' + total + ' luminárias no total)?\n\nCada etiqueta é paga na hora com o saldo da SuperFrete.')) return;
+    var ok = 0;
+    for (var i = 0; i < ids.length; i++) { if (await generate(ids[i], false)) ok++; }
+    selected = {}; render();
+    toast(ok + ' de ' + ids.length + ' etiqueta(s) gerada(s).', ok < ids.length);
+  }
+
+  async function retry(id) {
+    busy[id] = 'Atualizando…'; render();
+    try {
+      var d = await api({ action: 'sf-retry', orderId: id });
+      toast(d.ok ? 'Atualizado.' : (d.error || 'Não foi possível.'), !d.ok);
+    } catch (e) { toast(e.message, true); }
+    finally { delete busy[id]; await load(); }
+  }
+
+  async function openPrint(ids) {
+    var w = window.open('', '_blank'); // abre já no clique (evita bloqueio de pop-up)
+    try {
+      var d = await api({ action: 'sf-print', orderIds: ids });
+      if (d.ok && d.url) { if (w) w.location = d.url; else location.href = d.url; }
+      else { if (w) w.close(); toast(d.error || 'Não foi possível abrir a etiqueta.', true); }
+    } catch (e) { if (w) w.close(); toast(e.message, true); }
+  }
+  function printOne(id) { openPrint([id]); }
+  function bulkPrint() {
+    var ids = selectedIds().filter(function (id) { var r = byId(id); return r && r.sf.id && r.sf.status !== 'pending_payment'; });
+    if (ids.length) openPrint(ids);
+  }
+
+  async function markSent(id) {
+    var r = byId(id);
+    if (!confirm('Marcar o pedido de ' + r.name + ' como já enviado? Ele sai da lista "A enviar" (não gera etiqueta).')) return;
+    var d = await api({ action: 'place', orderId: id });
+    if (d.ok) { toast('Marcado como enviado.'); load(); } else toast(d.error || 'Erro.', true);
+  }
+
+  function start() { $('login').style.display = 'none'; $('app').style.display = 'block'; load(); }
+  function logout(msg) {
+    try { sessionStorage.removeItem('dash_pwd'); } catch (e) {}
+    $('app').style.display = 'none'; $('login').style.display = 'flex'; $('login-err').textContent = msg || '';
+  }
+  function doLogin(e) {
+    e.preventDefault(); password = $('pwd').value.trim(); if (!password) return;
+    try { sessionStorage.setItem('dash_pwd', password); } catch (err) {}
+    start();
+  }
+  try { password = sessionStorage.getItem('dash_pwd') || ''; } catch (e) {}
+  if (password) start(); else logout();
+</script>
+</body>
+</html>
