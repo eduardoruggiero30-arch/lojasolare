@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="preconnect" href="https://planweb.app">
+<link rel="preconnect" href="https://planweb.app" crossorigin>
+<link rel="preconnect" href="https://cdn-planweb.com">
+<link rel="modulepreload" href="https://planweb.app/scripts/dist/stories-videos/main.js">
+<script>
+[21539, 20362].forEach(function (id) {
+    var s = document.createElement('script');
+    s.src = 'https://planweb.app/scripts/dist/stories-videos.js?licenseId=' + id;
+    s.async = true; s.charset = 'UTF-8';
+    document.head.appendChild(s);
+});
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18541177493"></script>
 <script>
@@ -10,211 +22,838 @@
 
   gtag('config', 'AW-18541177493');
 </script>
-<script>(function addScript() { var script = document.createElement("script"); script.src = "https://planweb.app/scripts/dist/stories-videos.js?licenseId=21539"; script.type = "text/javascript"; script.async = true; script.charset = "UTF-8"; document.head.appendChild(script); })();</script>
+<!-- Event snippet for Visualização de página conversion page -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18541177493/_V9RCLaVhawdEJXVj4lF',
+      'value': 1.0,
+      'currency': 'BRL'
+  });
+</script>
+<script>
+  gtag('event', 'view_item', { currency: 'BRL', value: 87.90, items: [{ item_id: 'solare-luminaria', item_name: 'Luminária Solar Solare', price: 87.90, quantity: 1, google_business_vertical: 'retail' }] });
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo Sugerido - SOLARE PREMIUM</title>
-    <link rel="stylesheet" href="style.css?v=1.8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        .catalog-container {
-            max-width: 1200px;
-            margin: 120px auto 80px;
-            padding: 0 20px;
-        }
-        .catalog-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        .catalog-header h1 {
-            font-size: 2.5rem;
-            color: var(--primary-color);
-            margin-bottom: 15px;
-        }
-        .catalog-header p {
-            font-size: 1.1rem;
-            color: #666;
-        }
-        .product-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-        }
-        .catalog-card {
-            background: #fff;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            position: relative;
-            cursor: pointer;
-            transition: transform 0.3s ease;
-        }
-        .catalog-card:hover {
-            transform: translateY(-10px);
-        }
-        .catalog-img {
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            filter: grayscale(0.5); /* Sold out feel */
-        }
-        .catalog-info {
-            padding: 25px;
-        }
-        .catalog-info h3 {
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-        }
-        .sold-out-badge {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: #ff4444;
-            color: white;
-            padding: 8px 15px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            z-index: 5;
-        }
-        .out-notice {
-            color: #ff4444;
-            font-weight: 700;
-            font-size: 0.9rem;
-            margin-top: 10px;
-        }
-        @media (max-width: 768px) {
-            .product-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        /* Scarcity Overlay */
-        .scarcity-overlay {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.85);
-            display: none;
-            justify-content: center;
-            align-items: center;
-            z-index: 10000;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-        .overlay-content {
-            background: #fff;
-            color: #333;
-            padding: 40px;
-            border-radius: 20px;
-            max-width: 500px;
-            width: 90%;
-        }
-        .overlay-content i {
-            font-size: 4rem;
-            color: #ff4444;
-            margin-bottom: 20px;
-        }
-        .overlay-content h2 {
-            margin-bottom: 15px;
-            color: #000;
-        }
-        .overlay-content button {
-            background: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 8px;
-            margin-top: 25px;
-            font-weight: 700;
-            cursor: pointer;
-        }
-    </style>
+    <title>SOLARE - Luminária Solar de Parede Premium</title>
+    <link rel="preload" href="luminaria-warm.webp" as="image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="style.css?v=2.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
     <!-- Meta Pixel Code -->
-    <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','878359704804021');fbq('track','PageView');</script>
+    <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','878359704804021');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Luminária Solar Solare',content_category:'Iluminação Solar',content_ids:['solare-luminaria'],content_type:'product',value:8.00,currency:'BRL'});</script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=878359704804021&ev=PageView&noscript=1"/></noscript>
     <!-- End Meta Pixel Code -->
     <!-- TikTok Pixel Code -->
-    <script>!function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};ttq.load('D81PIDRC77UD0UBIK1I0');ttq.page()}(window,document,'ttq');</script>
+    <script>!function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};ttq.load('D81PIDRC77UD0UBIK1I0');ttq.page()}(window,document,'ttq');ttq.track('ViewContent',{contents:[{content_id:'solare-luminaria',content_type:'product',content_name:'Luminária Solar Solare'}],value:8.00,currency:'BRL'});</script>
     <!-- End TikTok Pixel Code -->
 </head>
 <body>
-    <header class="header" style="background: var(--primary-color); position: fixed; top: 0; width: 100%; z-index: 1000; padding: 15px 0;">
-        <div class="container">
-            <div class="logo" style="color: #fff;"><img src="logo-solare.png" alt="Solare Premium"></div>
+    <div class="menu-overlay" id="menu-overlay" onclick="toggleMobileMenu()"></div>
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        <div class="marquee">
+            <p>Liquidação Mês do consumidor + Frete Grátis Apenas Hoje • Liquidação Mês do consumidor + Frete Grátis Apenas Hoje • </p>
+            <p aria-hidden="true">Liquidação Mês do consumidor + Frete Grátis Apenas Hoje • Liquidação Mês do consumidor + Frete Grátis Apenas Hoje • </p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <button class="menu-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo"><img src="logo-solare.png" alt="Solare Premium"></div>
+            <nav id="main-nav">
+                <div class="nav-logo-mobile">
+                    <img src="logo-solare.png" alt="Solare Premium" loading="lazy">
+                </div>
+                <a href="#home" onclick="toggleMobileMenu()">🏠 Início</a>
+                <a href="https://wa.me/5521975605337" target="_blank">📞 Entre em contato</a>
+                <a href="catalogo.html">🛒 Ver mais produtos</a>
+
+                <div class="nav-testimonials-mobile">
+                    <div class="nav-testimonial-card">
+                        <div class="nt-header">
+                            <span class="nt-name">Marcos Oliveira</span>
+                            <span class="nt-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                        </div>
+                        <div class="nt-stars">⭐⭐⭐⭐⭐</div>
+                        <div class="nt-title">Instalação em 1 minuto!</div>
+                        <p class="nt-text">"Duvidei que seria fácil, mas é literal! Colei no muro e já está funcionando. Luz forte!"</p>
+                        <div class="nt-footer">
+                            <span>Ajudou?</span>
+                            <div class="nt-actions">
+                                <span><i class="far fa-thumbs-up"></i> 12</span>
+                                <span><i class="far fa-thumbs-down"></i> 0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav-testimonial-card">
+                        <div class="nt-header">
+                            <span class="nt-name">Juliana Silva</span>
+                            <span class="nt-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                        </div>
+                        <div class="nt-stars">⭐⭐⭐⭐⭐</div>
+                        <div class="nt-title">Economia absurda</div>
+                        <p class="nt-text">"Minha área externa ficou linda e o melhor: sem gastar 1 real na conta de luz. Carrega rápido!"</p>
+                        <div class="nt-footer">
+                            <span>Ajudou?</span>
+                            <div class="nt-actions">
+                                <span><i class="far fa-thumbs-up"></i> 8</span>
+                                <span><i class="far fa-thumbs-down"></i> 0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-contact-info">
+                    <p><i class="fab fa-whatsapp"></i> 21 97560-5337</p>
+                    <p>📦 Após realizar seu pedido, chame nosso suporte no WhatsApp para acompanhamento: (21) 97560-5337</p>
+                </div>
+            </nav>
+            <div class="header-icons">
+                <button class="header-icon-btn" aria-label="Pesquisar" onclick="document.querySelector('#home').scrollIntoView({behavior:'smooth'})">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </button>
+                <button class="header-icon-btn" aria-label="Carrinho" onclick="document.querySelector('.btn-checkout').scrollIntoView({behavior:'smooth'})">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="7" width="20" height="15" rx="2"/>
+                        <path d="M16 7V5a4 4 0 00-8 0v2"/>
+                    </svg>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="catalog-container">
-        <a href="index.html" style="text-decoration: none; color: var(--primary-color); font-weight: 700;">← Voltar para a Loja</a>
-        <div class="catalog-header">
-            <h1>Produtos Adicionais</h1>
-            <p>Os itens mais desejados da nossa linha premium.</p>
-        </div>
 
-        <div class="product-grid">
-            <!-- Product 1 -->
-            <div class="catalog-card" onclick="showSoldOut()">
-                <div class="sold-out-badge">ESGOTADO</div>
-                <img src="catalogo-1.jpg" class="catalog-img" alt="Luminária Solar Vintage">
-                <div class="catalog-info">
-                    <h3>Kit Luminária Solar Vintage Stake (4 un)</h3>
-                    <p>Efeito lanterna clássica para jardins e caminhos.</p>
-                    <div class="out-notice">Esgotado há 2 horas</div>
+    <main>
+        <!-- Home / Buy Section (New Hero) -->
+        <section id="home" class="buy-section">
+            <div class="container">
+                <div class="buy-grid">
+                    <div class="buy-gallery">
+                        <div class="main-gallery-img">
+                             <img id="variant-image" src="luminaria-warm.webp" alt="Product View" fetchpriority="high" width="640" height="640">
+                        </div>
+                        <div class="thumbnails">
+                            <img src="luminaria-warm-thumb.jpg" width="80" height="80" class="thumb active" onclick="updateMainImage('luminaria-warm.webp', this)" loading="lazy">
+                            <img src="luminaria-white-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-white.jpg', this)" loading="lazy">
+                            <img src="luminaria-info-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-info.webp', this)" loading="lazy">
+                            <img src="luminaria-ip65-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-ip65.webp', this)" loading="lazy">
+                            <img src="luminaria-instalacao-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-instalacao.webp', this)" loading="lazy">
+                            <img src="luminaria-escada-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-escada.webp', this)" loading="lazy">
+                            <img src="luminaria-colagem-thumb.jpg" width="80" height="80" class="thumb" onclick="updateMainImage('luminaria-colagem.webp', this)" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="buy-options">
+                        <div class="product-status">Novo | 2657 vendidos</div>
+                        <h2>Luminária Solar de Parede [Pague 2 e Leve 4] <span class="verified-icon"></span></h2>
+                        
+                        <!-- Testimonial Summary -->
+                        <div class="testimonial-summary">
+                            <div class="avatar-group">
+                                <div class="avatar-item">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&q=60" alt="João" loading="lazy">
+                                    <div class="tooltip">João Silva<br><span>Especialista em Iluminação</span></div>
+                                </div>
+                                <div class="avatar-item">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face&q=60" alt="Mariana" loading="lazy">
+                                    <div class="tooltip">Mariana Costa<br><span>Arquiteta</span></div>
+                                </div>
+                                <div class="avatar-item">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face&q=60" alt="Ana" loading="lazy">
+                                    <div class="tooltip">Ana Oliveira<br><span>Designer de Interiores</span></div>
+                                </div>
+                                <div class="avatar-item">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face&q=60" alt="Ricardo" loading="lazy">
+                                    <div class="tooltip">Ricardo Souza<br><span>Cliente Satisfeito</span></div>
+                                </div>
+                            </div>
+                            <div class="rating-info">
+                                <div class="stars-small">★★★★★</div>
+                                <p><strong>4.9/5</strong> — Junte-se a +2.400 clientes satisfeitos</p>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Urgency Box -->
+                        <div class="urgency-box">
+                            <div class="urgency-header">
+                                <span class="pulse-dot-red"></span>
+                                <span class="urgency-fire">🔥</span>
+                                <span class="urgency-title">Oferta acaba HOJE!</span>
+                            </div>
+                        </div>
+
+                        <!-- Purchase Notification Toast Container -->
+                        <div id="purchase-toast-container" class="toast-container"></div>
+
+                        <p class="subtitle">Selecione as opções abaixo para ver o desconto exclusivo</p>
+
+                        <!-- Option: Light color -->
+                        <div class="option-group">
+                            <label>Cor da Luz:</label>
+                            <div class="variant-grid">
+                                <button class="variant-btn active" data-type="light" data-value="warm" onclick="selectVariant(this, 'light')">
+                                    <span class="color-circle warm"></span> Luz Quente (Amarela)
+                                </button>
+                                <button class="variant-btn" data-type="light" data-value="white" onclick="selectVariant(this, 'light')">
+                                    <span class="color-circle white"></span> Luz Branca (Fria)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Option: Kit -->
+                        <div class="option-group">
+                            <label>Escolha seu kit:</label>
+                            <div class="quantity-grid kit-grid">
+                                <div class="qty-card active" onclick="selectKit(2, 87.90, 129.90, this)">
+                                    <span class="badge-qty">MAIS POPULAR</span>
+                                    <span class="qty-num">PAGUE 1 LEVE 2</span>
+                                    <span class="qty-price">R$ 87,90</span>
+                                </div>
+                                <div class="qty-card" onclick="selectKit(4, 107.90, 199.90, this)">
+                                    <span class="badge-qty">MELHOR VALOR</span>
+                                    <span class="qty-num">PAGUE 2 LEVE 4</span>
+                                    <span class="qty-price">R$ 107,90</span>
+                                </div>
+                            </div>
+                            <div class="kit-qty-row">
+                                <span class="kit-qty-label">Quantos kits?</span>
+                                <div class="kit-qty-controls">
+                                    <button class="kit-qty-btn" onclick="changeKitQty(-1)">−</button>
+                                    <span class="kit-qty-value" id="kit-qty-display">1</span>
+                                    <button class="kit-qty-btn" onclick="changeKitQty(1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="checkout-box">
+                            <div class="pricing-container">
+                                <div class="price-header">
+                                    <span class="label">Preço:</span>
+                                    <div class="price-details">
+                                        <div class="old-price">DE <s id="original-price">R$ 129,90</s></div>
+                                        <div class="current-price-row">
+                                            <span class="main-price" id="display-price">R$ 87,90</span>
+                                            <span class="discount-percent" id="discount-badge">↓ 32%</span>
+                                        </div>
+                                        <div class="installment-hint">em até 12x de <span id="inst-price">R$ 7,33</span></div>
+                                        <button class="view-installments" id="toggle-inst-btn" onclick="toggleInstallmentDropdown()">Ver opções de parcelamento <i class="fas fa-chevron-down"></i></button>
+                                        
+                                        <!-- Pix Discount Row -->
+                                        <div class="pix-row">
+                                            <svg class="pix-icon" viewBox="0 0 100 38" xmlns="http://www.w3.org/2000/svg" aria-label="Pix">
+                                                <path fill="#32BCAD" d="M14.5 8.5L8.5 14.5a2 2 0 000 2.83l6 6a2 2 0 002.83 0l6-6a2 2 0 000-2.83l-6-6a2 2 0 00-2.83 0z"/>
+                                                <text x="28" y="27" font-family="Arial,sans-serif" font-weight="900" font-size="22" fill="#32BCAD">pix</text>
+                                            </svg>
+                                            <div class="pix-content">
+                                                <span class="pix-text"><strong>R$ <span id="pix-price">83,51</span></strong> no Pix <span class="pix-badge">5% OFF</span></span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Inline Installment Dropdown -->
+                                        <div id="installments-dropdown" class="inst-dropdown">
+                                            <div id="installments-table-container"></div>
+                                        </div>
+
+                                        <div class="savings-badge" id="savings-badge">R$ 42,00 de desconto</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn-checkout" onclick="handleCheckout()">COMPRAR AGORA</button>
+                            <div class="secure-checkout">
+                                <span>🔒 Pagamento 100% Seguro</span>
+                            </div>
+
+                            <!-- Infinite Testimonial Slider -->
+                            <div class="testimonial-marquee-wrapper">
+                                <div class="testimonial-marquee">
+                                    <div class="marquee-content">
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Mariana S.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Iluminação incrível no jardim!"</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Ricardo G.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Sem fios e sem susto na conta de luz."</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Ana Paula</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Instalação vapt-vupt. Amei!"</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Carlos M.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Design premium, material resistente."</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Julia F.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Bateria dura a noite toda. Nota 10!"</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Roberto L.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Melhor compra pro meu quintal."</p>
+                                        </div>
+                                        <!-- DUPLICATE FOR INFINITE LOOP -->
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Mariana S.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Iluminação incrível no jardim!"</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Ricardo G.</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Sem fios e sem susto na conta de luz."</p>
+                                        </div>
+                                        <div class="marquee-card">
+                                            <div class="mc-header">
+                                                <span class="mc-name">Ana Paula</span>
+                                                <span class="mc-verified"><i class="fas fa-check-circle"></i> Verificado</span>
+                                            </div>
+                                            <div class="mc-stars">⭐⭐⭐⭐⭐</div>
+                                            <p class="mc-text">"Instalação vapt-vupt. Amei!"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Product 2 -->
-            <div class="catalog-card" onclick="showSoldOut()">
-                <div class="sold-out-badge">ESGOTADO</div>
-                <img src="catalogo-2.jpg" class="catalog-img" alt="Balizador Garden">
-                <div class="catalog-info">
-                    <h3>Balizador Solar de Chão High-Power (4 un)</h3>
-                    <p>Ideal para balizamento de garagens e áreas de lazer.</p>
-                    <div class="out-notice">Esgotado há 2 horas</div>
+
+        <!-- Product Description Section (Moved and Enhanced) -->
+        <section id="description-details" class="product-description">
+            <div class="container">
+                <div class="description-header">
+                    <h2>Led Luminária Solar de Parede: Acende sozinha ao escurecer com gasto zero na conta de luz</h2>
+                    <p>Tecnologia solar ultra-resistente (IP65) que dispensa fiação. Instalação instantânea: basta fixar na parede e o sistema já está funcionando.</p>
+                </div>
+
+                <div class="gif-box">
+                    <video class="lazy-video" loop muted playsinline preload="none">
+                        <source data-src="demo-uso.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="desc-item left">
+                    <div class="desc-text">
+                        <h3>À Prova D'água (IP65)</h3>
+                        <p>Com revestimento de ABS resistente e painel solar de alta qualidade, a Solare foi projetada para resistir à chuva, ao vento e ao calor extremo. Sua construção durável e resistente a choques garante anos de funcionamento sem preocupações.</p>
+                    </div>
+                    <div class="gif-box water-demo">
+                        <video class="lazy-video" loop muted playsinline preload="none">
+                            <source data-src="demo-prova-dagua.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="desc-image">
+                        <img src="luminaria-ip65.webp" alt="Resistência IP65" loading="lazy">
+                    </div>
+                </div>
+
+                <script>
+                (function() {
+                    var videos = document.querySelectorAll('video.lazy-video');
+                    function loadVideo(v) {
+                        var src = v.querySelector('source');
+                        if (src.dataset.src) { src.src = src.dataset.src; v.load(); }
+                        v.play().catch(function(){});
+                    }
+                    if (!('IntersectionObserver' in window)) {
+                        videos.forEach(loadVideo);
+                        return;
+                    }
+                    var io = new IntersectionObserver(function(entries) {
+                        entries.forEach(function(entry) {
+                            var v = entry.target;
+                            if (entry.isIntersecting) {
+                                loadVideo(v);
+                            } else {
+                                v.pause();
+                            }
+                        });
+                    }, { rootMargin: '200px 0px' });
+                    videos.forEach(function(v) { io.observe(v); });
+                })();
+                </script>
+
+                <div class="desc-item right">
+                    <div class="desc-image">
+                        <img src="luminaria-info.webp" alt="Carregamento Solar" loading="lazy">
+                    </div>
+                    <div class="desc-text">
+                        <h3>Economia Total: Gasto ZERO</h3>
+                        <p>A SOLARE elimina completamente a necessidade de consumo de energia elétrica convencional. Painéis solares de alta eficiência carregam durante o dia (2-3h sob sol direto) para iluminar sua noite por até 12 horas.</p>
+                    </div>
+                </div>
+
+                <div class="desc-item left">
+                    <div class="desc-text">
+                        <h3>Modo Automático Inteligente</h3>
+                        <p>Não se preocupe em ligar ou desligar. Graças ao sensor crepuscular integrado, as luzes se acendem automaticamente ao anoitecer e se apagam ao amanhecer, garantindo praticidade total.</p>
+                    </div>
+                    <div class="desc-image">
+                        <img src="luminaria-escada.webp" alt="Modo Automático" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="desc-item right">
+                    <div class="desc-image">
+                        <img src="luminaria-instalacao.webp" alt="Instalação Fácil" loading="lazy">
+                    </div>
+                    <div class="desc-text">
+                        <h3>Instalação Expressa</h3>
+                        <p>Sem furos complicados ou fiação elétrica. Você instala em menos de 1 minuto usando fita colante de alta resistência ou parafusos inclusos. Liberdade total para iluminar degraus, muros e jardins.</p>
+                    </div>
+                </div>
+
+                <!-- Specs Table -->
+                <div class="specs-section">
+                    <div class="specs-box">
+                        <h3>Especificações Técnicas</h3>
+                        <table class="specs-table">
+                            <tr>
+                                <td><strong>Material</strong></td>
+                                <td>ABS de alta resistência</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cor da Luz</strong></td>
+                                <td>Branco Quente / Branco Frio (Selecionável)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Proteção</strong></td>
+                                <td>IP65 (Totalmente à prova d'água)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bateria</strong></td>
+                                <td>Ni-MH 600Mah de Lítio</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Painel Solar</strong></td>
+                                <td>Silício Monocristalino 2V / 200ma</td>
+                            </tr>
+                        </table>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Product 3 -->
-            <div class="catalog-card" onclick="showSoldOut()">
-                <div class="sold-out-badge">ESGOTADO</div>
-                <img src="catalogo-3.png" class="catalog-img" alt="Refletor Street">
-                <div class="catalog-info">
-                    <h3>Refletor Solar Street Smart com Sensor</h3>
-                    <p>Iluminação inteligente com controle remoto e alta potência.</p>
-                    <div class="out-notice">Esgotado há 2 horas</div>
+        <!-- Benefits Section -->
+        <section id="benefits" class="benefits">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Por que escolher a Solare?</h2>
+                    <p>Tecnologia de ponta para sua área externa</p>
                 </div>
+                <div class="card-stack-wrapper">
+                    <div id="benefit-card-stack" class="card-stack">
+                        <!-- Card 1 -->
+                        <div class="card-stack-item active" data-index="0">
+                            <div class="card-content">
+                                <img src="luminaria-info.webp" alt="100% Solar" loading="lazy">
+                                <div class="card-overlay"></div>
+                                <div class="card-info">
+                                    <span class="card-tag">Sustentável</span>
+                                    <h3>100% Solar</h3>
+                                    <p>Painéis de alta eficiência que brilham a noite toda com gasto zero.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="card-stack-item" data-index="1">
+                            <div class="card-content">
+                                <img src="luminaria-ip65.webp" alt="IP65" loading="lazy">
+                                <div class="card-overlay"></div>
+                                <div class="card-info">
+                                    <span class="card-tag">Resistente</span>
+                                    <h3>Resistência IP65</h3>
+                                    <p>Proteção total contra chuvas, ventos e o sol forte do Brasil.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="card-stack-item" data-index="2">
+                            <div class="card-content">
+                                <img src="luminaria-instalacao.webp" alt="Instalação" loading="lazy">
+                                <div class="card-overlay"></div>
+                                <div class="card-info">
+                                    <span class="card-tag">Fácil</span>
+                                    <h3>Instalação Expressa</h3>
+                                    <p>Livre de fios. Fixe em qualquer lugar em menos de 1 minuto.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="card-stack-item" data-index="3">
+                            <div class="card-content">
+                                <img src="luminaria-garden.webp" alt="Design" loading="lazy">
+                                <div class="card-overlay"></div>
+                                <div class="card-info">
+                                    <span class="card-tag">Premium</span>
+                                    <h3>Design Moderno</h3>
+                                    <p>O toque de luxo que faltava na fachada da sua casa.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dots Navigation -->
+                    <div class="card-stack-dots" id="card-stack-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <div class="reviews-header-dashboard">
+                    <div class="reviews-summary-card">
+                        <div class="summary-top">
+                            <span class="avg-label">Média</span>
+                            <span class="avg-score">4.9</span>
+                            <div class="stars-row">★★★★★</div>
+                            <span class="review-count">(1.647)</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-distribution">
+                        <div class="dist-row">
+                            <span class="label">Excelente</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 93.2%"></div></div>
+                            <span class="percent">93.2%</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="label">Boa</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 5.1%"></div></div>
+                            <span class="percent">5.1%</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="label">Média</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 1.2%"></div></div>
+                            <span class="percent">1.2%</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="label">Ruim</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 0.5%"></div></div>
+                            <span class="percent">0.5%</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="label">Terrível</span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div>
+                            <span class="percent">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="customer-photos-summary">
+                        <h3>Fotos do cliente</h3>
+                        <div class="mini-gallery">
+                            <img src="review-vania-v2.webp" alt="Client Photo" loading="lazy">
+                            <img src="review-maria.webp" alt="Client Photo" loading="lazy">
+                            <img src="review-brenda.webp" alt="Client Photo" loading="lazy">
+                            <img src="review-1.webp" alt="Client Photo" loading="lazy">
+                            <div class="more-photos"><i class="fas fa-ellipsis-h"></i></div>
+                        </div>
+                        <button class="btn-write-review" onclick="toggleReviewModal()">Escreva um comentário</button>
+                    </div>
+                </div>
+
+                <div class="reviews-filters">
+                    <span class="results-count">Mostrando 1 – 15 De 1.647 Avaliações</span>
+                    <div class="filter-tabs">
+                        <button class="tab-btn active">Excelente (1.534)</button>
+                        <button class="tab-btn">Boa (84)</button>
+                        <button class="tab-btn">Com fotos (213)</button>
+                    </div>
+                </div>
+
+                <div class="reviews-grid" id="reviews-list">
+                    <!-- Pre-filled Review 1 -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-vania-v2.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">V</span> vania da silva</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"Minha área externa ficou outra coisa! As luminárias dão um toque de luxo surreal. Instalei 4 no meu muro em menos de 5 minutos. Recomendo muito!"</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 15</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 2 -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-brenda.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">B</span> brenda castilho</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"O sensor de presença é ótimo, mas o sensor de luz (acender sozinha) é o que eu mais amei. Não preciso me preocupar com nada. Chego em casa e já está tudo iluminado."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 18</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 4</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 3 -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-maria.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">M</span> maria menezes</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"Já comprei de outras marcas mas essa é a mais forte. O material parece ser bem resistente à chuva. Já pegou um temporal aqui no Rio e continuou firme."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 15</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 4 (New) -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-roberto.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">R</span> roberto mendes</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"O efeito na parede é muito bonito. Gostei que dá pra sentir a qualidade do material no toque. O sensor funciona super bem."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 12</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 1</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 5 (New) -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-2.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">J</span> juliana costa</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"Coloquei várias no corredor da entrada e ficou parecendo hotel de luxo. A economia na conta de luz já deve compensar rapidinho."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 22</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 6 (New) -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-3.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">M</span> marcos oliveira</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"Chegou tudo certinho, bem embalado. Vem até com os parafusos e buchas, mas usei a fita dupla face 3M e ficou bem firme."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 9</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pre-filled Review 7 (New) -->
+                    <div class="review-card">
+                        <div class="rc-image">
+                            <img src="review-4.webp" alt="Review Image" loading="lazy">
+                            <div class="rc-user-tag"><span class="avatar-letter">S</span> sandra regina</div>
+                        </div>
+                        <div class="rc-content">
+                            <div class="stars">★★★★★ <i class="fas fa-check-circle verified-check"></i></div>
+                            <p>"Meu muro é comprido e essas luminárias preencheram o espaço perfeitamente. A iluminação é forte o suficiente para dar segurança."</p>
+                            <div class="rc-footer">
+                                <div class="vote"><i class="far fa-thumbs-up"></i> 14</div>
+                                <div class="vote"><i class="far fa-thumbs-down"></i> 0</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ver mais comentários -->
+                <div style="text-align:center; margin-top: 24px;">
+                    <button onclick="showClienteAviso()" style="background:#fff; border: 1.5px solid #1a3c34; color:#1a3c34; padding: 13px 32px; border-radius: 50px; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; transition: background 0.2s;">
+                        Ver mais comentários
+                    </button>
+                </div>
+
+                <!-- Aviso cliente -->
+                <div id="aviso-cliente" style="display:none; margin-top: 14px; text-align:center;">
+                    <p style="display:inline-block; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12.5px; font-weight:500; padding: 10px 18px; border-radius: 8px; line-height:1.5;">
+                        🔒 Para ver mais avaliações é necessário ser cliente da Solare.<br>
+                        <span style="color:#1a3c34; font-weight:700;">Faça sua compra e acesse a comunidade exclusiva!</span>
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Review Modal -->
+        <div id="review-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="toggleReviewModal()">&times;</span>
+                <h2>Sua Avaliação</h2>
+                <form id="review-form">
+                    <div class="form-group">
+                        <label>Seu Nome</label>
+                        <input type="text" id="rev-name" placeholder="Ex: Maria oliveira" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Estrelas</label>
+                        <div class="star-rating-input">
+                            <input type="radio" name="rating" id="star5" value="5"><label for="star5">★</label>
+                            <input type="radio" name="rating" id="star4" value="4"><label for="star4">★</label>
+                            <input type="radio" name="rating" id="star3" value="3"><label for="star3">★</label>
+                            <input type="radio" name="rating" id="star2" value="2"><label for="star2">★</label>
+                            <input type="radio" name="rating" id="star1" value="1"><label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Seu Comentário</label>
+                        <textarea id="rev-text" rows="4" placeholder="O que achou do produto?" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Foto (Opcional)</label>
+                        <div class="file-input-wrapper">
+                            <button class="btn-file">Escolher Imagem</button>
+                            <input type="file" id="rev-image" accept="image/*">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit-review">Enviar Avaliação</button>
+                </form>
             </div>
         </div>
     </main>
 
-    <footer style="background: #0D1F1B; color: #fff; padding: 60px 0 20px;">
-        <div class="container" style="text-align: center;">
-            <div class="logo" style="margin-bottom: 20px;"><img src="logo-solare.png" alt="Solare Premium"></div>
-            <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 10px;">Rua Herminia Soares, 191, Rio de Janeiro</p>
-            <p style="opacity: 0.6; font-size: 0.9rem;">&copy; 2026 SOLARE PREMIUM - Todos os direitos reservados.</p>
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-app">
+                <h4>Baixe nosso aplicativo</h4>
+                <div class="app-badges">
+                    <a href="#" class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" loading="lazy"></a>
+                    <a href="#" class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" loading="lazy"></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sobre Nós</h4>
+                <ul>
+                    <li><a href="a-empresa.html">A Empresa</a></li>
+                    <li><a href="https://wa.me/5521975605337" target="_blank">Contato</a></li>
+                    <li><a href="faq.html">Perguntas Frequentes (FAQ)</a></li>
+                    <li><a href="privacy-policy.html">Política de Privacidade</a></li>
+                    <li><a href="returns-exchanges.html">Política de Troca e Devolução</a></li>
+                    <li><a href="rastreio.html">Rastreio de Pedidos</a></li>
+                    <li><a href="terms-of-use.html">Termos e Condições</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-atendimento">
+                <h4>ATENDIMENTO AO CLIENTE</h4>
+                <p>📦 Após realizar seu pedido, chame nosso suporte no WhatsApp para acompanhamento: (21) 97560-5337</p>
+                <p><strong>Whatsapp:</strong> <a href="https://wa.me/5521975605337" target="_blank" class="whatsapp-highlight">+55 21 97560-5337</a></p>
+                <p><strong>Horários:</strong> Seg a Sex: 09h as 17h</p>
+                
+                <div class="social-icons">
+                    <strong>Siga-nos:</strong>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-trust">
+                <h4>PAGAMENTO SEGURO</h4>
+                <p>Compra Segura via Mercado Pago</p>
+                <div class="payment-badges" style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
+                    <img src="https://img.icons8.com/color/48/000000/visa.png" width="32" height="32" alt="Visa" loading="lazy">
+                    <img src="https://img.icons8.com/color/48/000000/mastercard.png" width="32" height="32" alt="Mastercard" loading="lazy">
+                    <img src="https://img.icons8.com/color/48/000000/amex.png" width="32" height="32" alt="Amex" loading="lazy">
+                    <img src="https://img.icons8.com/color/48/000000/barcode.png" width="32" height="32" alt="Boleto" loading="lazy">
+                    <img src="https://img.icons8.com/color/48/000000/pix.png" width="32" height="32" alt="Pix" loading="lazy">
+                    <img src="https://img.icons8.com/color/48/000000/mercado-pago.png" width="32" height="32" alt="Mercado Pago" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <div class="container company-info">
+            <p>Rua Herminia Soares, 191, Rio de Janeiro</p>
+        </div>
+
+        <div class="copyright">
+            Direitos de Autor &copy; 2026 <a href="index.html" style="color: inherit; text-decoration: none; font-weight: 700;"><img src="logo-solare.png" alt="Solare Premium" class="copyright-logo" loading="lazy"></a>.
         </div>
     </footer>
-
-    <!-- Scarcity Overlay -->
-    <div id="scarcityOverlay" class="scarcity-overlay">
-        <div class="overlay-content">
-            <i class="fas fa-clock"></i>
-            <h2>PRODUTO ESGOTADO</h2>
-            <p style="font-size: 1.2rem; margin-bottom: 10px;">Este item esgotou há <strong>2 horas</strong> devido à liquidação do dia.</p>
-            <p>Novas unidades estarão disponíveis em breve.</p>
-            <button onclick="hideSoldOut()">ENTENDI</button>
-        </div>
-    </div>
-
+    <script src="script.js?v=2.0" defer></script>
+    <script src="cart-drawer.js?v=1.5" defer></script>
     <script>
-        function showSoldOut() {
-            document.getElementById('scarcityOverlay').style.display = 'flex';
-        }
-        function hideSoldOut() {
-            document.getElementById('scarcityOverlay').style.display = 'none';
-        }
+    window.addEventListener('DOMContentLoaded', function () {
+        // Preços desta página (o script.js traz os da página de liquidação)
+        var firstKit = document.querySelector('.kit-grid .qty-card');
+        if (typeof selectKit === 'function') selectKit(2, 87.90, 129.90, firstKit);
+
+        // "Comprar agora" abre o carrinho lateral em vez de ir direto ao checkout
+        window.handleCheckout = function () {
+            var activeLight = document.querySelector('.variant-btn.active[data-value]');
+            var light = activeLight ? activeLight.getAttribute('data-value') : 'warm';
+            var price = window.currentSelectedPrice, qty = window.currentSelectedQty;
+            if (typeof gtag === 'function') {
+                gtag('event', 'add_to_cart', { currency: 'BRL', value: price, items: [{ item_id: 'solare-luminaria', item_name: 'Luminária Solar Solare', price: price, quantity: 1, google_business_vertical: 'retail' }] });
+            }
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'AddToCart', { content_name: 'Luminária Solar Solare', content_ids: ['solare-luminaria'], content_type: 'product', value: price, currency: 'BRL', num_items: qty });
+            }
+            window.openCartDrawer({ qty: qty, price: price, oldPrice: window.currentSelectedOldPrice, light: light });
+        };
+    });
     </script>
 <script src="live-tracker.js?v=1.0" defer></script>
 </body>
