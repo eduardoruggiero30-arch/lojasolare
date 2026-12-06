@@ -23,6 +23,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
     <title>Finalizar Compra — Solare</title>
     <script src="https://sdk.mercadopago.com/js/v2"></script>
+    <!-- Antifraude do Mercado Pago: identifica o aparelho (device ID) e melhora a aprovação do cartão -->
+    <script src="https://www.mercadopago.com/v2/security.js" view="checkout" async></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -1711,10 +1713,21 @@
                 return;
             }
 
+            // Device ID do antifraude do Mercado Pago (se não existir, segue sem ele)
+            let cardDeviceId = null;
+            try {
+                cardDeviceId = window.MP_DEVICE_SESSION_ID || null;
+                if (!cardDeviceId) {
+                    const muidMatch = document.cookie.split(';').map(c => c.trim()).find(c => c.startsWith('muid='));
+                    if (muidMatch) cardDeviceId = muidMatch.split('=')[1] || null;
+                }
+            } catch (_) {}
+
             const res = await fetch('/api/process-payment', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
+                    deviceId: cardDeviceId,
                     customerName: document.getElementById('cust-name').value,
                     customerEmail: document.getElementById('cust-email').value,
                     customerCpf: document.getElementById('cust-cpf').value,
